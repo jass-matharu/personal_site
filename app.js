@@ -15,27 +15,27 @@ const CARS = [
     name: 'Skills & Expertise',
     subtitle: 'What I Work With',
     award: '',
-    desc: 'AI/ML engineering, full-stack development, and cloud infrastructure. Focused on building production-ready intelligent systems.',
-    tags: ['Python', 'LangGraph', 'RAG', 'AWS', 'Next.js', 'Three.js', 'Flask', 'Docker', 'XGBoost', 'Deep Learning'],
+    desc: 'LLM and AI engineering, backend and API development, and cloud infrastructure. Focused on building production-ready intelligent systems.',
+    tags: ['Python', 'SQL', 'Java', 'Dart', 'LangGraph', 'Tool Calling', 'RAG', 'Flask', 'REST APIs', 'SQLAlchemy', 'AWS', 'Terraform', 'Twilio', 'k6'],
     github: null,
     video: null,
-    position: { x: 0, y: 0, z: 8 },
+    position: { x: 0, y: 0, z: 6 },
     rotation: 0.0,
     scale: 0.8,
-    cockpit: { posX: 0, posY: 0.3, posZ: 9.0, lookY: 0.2, lookZ: 0 },
+    cockpit: { posX: 0, posY: 0.3, posZ: 7.0, lookY: 0.2, lookZ: 0 },
   },
   {
     model: '2016_pagani_huayra_bc/scene.gltf',
     category: 'project',
     name: 'Roomie',
     subtitle: 'AI Interior Designer',
-    award: 'Sophiie Hackathon 2026 \u00b7 5th / 15',
+    award: 'Sophiie Hackathon 2026 \u00b7 5th / 15 \u00b7 Feb 2026',
     desc: "Upload a photo of your room and Roomie's AI agent autonomously finds matching furniture on Facebook Marketplace, compares prices, and messages sellers on your behalf.",
     tags: ['LangGraph', 'GPT-4 Vision', 'AI Agents', 'Python'],
     github: 'https://github.com/JasMatharu/roomie',
     video: 'https://www.youtube.com/embed/0mxCZzDBado',
     videoPos: { left: '51%', top: '84%' },
-    position: { x: -3, y: 0, z: 5 },
+    position: { x: -2, y: 0, z: 4 },
     rotation: -0.3,
     cockpit: { posX: -0.005, posY: 0.20, posZ: 0, lookY: 0.15, lookZ: 0.4 },
   },
@@ -62,7 +62,7 @@ const CARS = [
     ],
     video: 'https://www.youtube.com/embed/lLBdEXCamtU',
     videoPos: { left: '51%', top: '56%' },
-    position: { x: 3, y: 0, z: 5 },
+    position: { x: -4, y: 0, z: 0 },
     rotation: -0.5,
     cockpit: { posX: -0.01, posY: 0.35, posZ: -0.18, lookY: 0.10, lookZ: 0.4 },
   },
@@ -77,7 +77,7 @@ const CARS = [
     github: 'https://github.com/jass420',
     video: 'https://www.youtube.com/embed/p7RATnINbfk',
     videoPos: { left: '52%', top: '90%' },
-    position: { x: 8, y: 0, z: 3 },
+    position: { x: -8, y: 0, z: -4 },
     rotation: 0.5,
     cockpit: { posX: -0.05, posY: 0.25, posZ: -0.06, lookY: 0.10, lookZ: 0.4 },
 
@@ -87,24 +87,24 @@ const CARS = [
     category: 'work',
     projects: [
       {
-        name: 'Gradianza AI',
-        subtitle: 'AI Receptionist Platform',
-        award: 'Nov 2025 \u2013 Present',
-        desc: 'Architecting an AI-powered receptionist handling bookings for hotels and restaurants. Currently deployed and scaled to handle hundreds of calls per day. Built custom agents and a RAG pipeline with full privacy.',
-        tags: ['AI Agents', 'RAG', 'LangGraph', 'Voice AI'],
+        name: 'The Diet Science',
+        subtitle: 'Co-Founder & AI Engineer \u00b7 AI Nutritionist',
+        award: 'Feb 2026 \u2013 Present',
+        desc: 'Architecting an AI nutritionist that delivers personalised guidance through a real-time voice agent, backed by a RAG pipeline (Pinecone + OpenAI) orchestrated with a LangGraph agent; currently in trial with 15 users. Deployed on a hybrid AWS architecture following a modular monolithic design.',
+        tags: ['Voice AI', 'RAG', 'Pinecone', 'LangGraph', 'AWS Lambda', 'ECS Fargate'],
         github: null,
       },
       {
-        name: 'The Diet Science',
-        subtitle: 'AI-Powered Nutritionist',
-        award: 'Feb 2026 \u2013 Present',
-        desc: 'Architecting an AI-powered nutritionist using RAG with Pinecone and OpenAI to retrieve personalised nutrition information via a LangGraph agent; currently in trial with 15 users.',
-        tags: ['RAG', 'Pinecone', 'OpenAI', 'LangGraph', 'Python'],
+        name: 'Gradianza AI',
+        subtitle: 'Founder & AI Engineer \u00b7 Deepfake Detection',
+        award: 'Nov 2025 \u2013 Present',
+        desc: 'Building a layered deepfake-detection system that pairs a frozen CLIP (ViT-L/14) classifier with a cross-view consistency layer to flag AI-generated and face-swapped selfies in remote KYC/AML onboarding, producing interpretable accept/reject verdicts.',
+        tags: ['CLIP ViT-L/14', 'Computer Vision', 'KYC/AML', 'Python'],
         github: null,
       },
     ],
     video: null,
-    position: { x: 4, y: 0, z: -6 },
+    position: { x: 3, y: 0, z: 4 },
     rotation: 0.3,
     cockpit: { posX: -0.01, posY: 0.35, posZ: -0.18, lookY: 0.10, lookZ: 0.4 },
 
@@ -122,24 +122,24 @@ const CARS = [
         github: null,
       },
       {
-        name: 'Webcom',
-        subtitle: 'App Developer',
-        award: 'Dec 2024 \u2013 Feb 2025',
-        desc: 'Developed and deployed an internal Flutter app for real estate listings; improved app performance by 30%.',
-        tags: ['Flutter', 'Dart', 'Mobile'],
-        github: null,
-      },
-      {
         name: 'Academic Tutor',
         subtitle: 'University of Queensland',
         award: 'Feb 2025 \u2013 Jun 2025',
-        desc: 'Facilitated tutorials and practicals for second-year CS students in Theory of Computing (COMP2048).',
+        desc: 'Facilitated tutorials and practical sessions (4 practicals and 1 tutorial) for second-year computer science students in Theory of Computing (COMP2048).',
         tags: ['Teaching', 'Theory of Computing'],
+        github: null,
+      },
+      {
+        name: 'Webcom',
+        subtitle: 'App Developer',
+        award: 'Dec 2024 \u2013 Feb 2025',
+        desc: 'Collaborated in a team of 4 to develop and deploy an internal Flutter app for real estate listings; improved app performance by 30% through UI component optimisation and asynchronous data handling in Dart.',
+        tags: ['Flutter', 'Dart', 'Mobile'],
         github: null,
       },
     ],
     video: null,
-    position: { x: -4, y: 0, z: -6 },
+    position: { x: 5, y: 0, z: -2 },
     rotation: 0.4,
   },
 ];
@@ -157,8 +157,8 @@ let scrollCooldown = false;
 let tutorialOpen = false;
 
 // Camera targets
-const SHOWROOM_CAM = { x: 0, y: 6, z: 16 };
-const SHOWROOM_TARGET = { x: 0, y: 0, z: -1 };
+const SHOWROOM_CAM = { x: 0, y: 5, z: 11 };
+const SHOWROOM_TARGET = { x: 0, y: 0, z: 0 };
 
 let cockpitBasePosition = new THREE.Vector3();
 let cockpitLookTarget = new THREE.Vector3();
